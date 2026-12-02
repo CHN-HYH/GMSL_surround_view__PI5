@@ -1,0 +1,34 @@
+%YAML:1.0
+---
+model: pinhole
+resolution: !!opencv-matrix
+   rows: 2
+   cols: 1
+   dt: i
+   data: [ 1280, 960 ]
+camera_matrix: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 5.8987869364101880e+02, 0., 6.4543436303177134e+02, 0.,
+       5.8972187908508636e+02, 4.7929504012886002e+02, 0., 0., 1. ]
+dist_coeffs: !!opencv-matrix
+   rows: 1
+   cols: 5
+   dt: d
+   data: [ -2.8158479929430502e-01, 7.6579936802092977e-02,
+       1.4100869235678384e-03, -3.7828372176289043e-04,
+       -9.2151546178420168e-03 ]
+rms: 1.4208109001522455e+00
+# BEGIN ground projection
+project_matrix: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ -3.6290602489947227e-01, 2.6871823630934776e-02,
+       2.2365180327593740e+02, 1.2932882587499215e-03,
+       1.0257639691157515e-01, -2.5459598165677511e+02,
+       -1.4318879624249481e-05, -3.8459228761858516e-03, 1. ]
+projection_frame: undistorted_pixels_to_camera_ground_mm_right_forward
+projection_method: manual_four_inner_corners
+# END ground projection
