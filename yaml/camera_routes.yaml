@@ -1,12 +1,12 @@
 front:
-  bus: 1f00128000.csi
-  channel: 2
+  bus: 1f00110000.csi
+  channel: 0
 back:
   bus: 1f00128000.csi
-  channel: 0
+  channel: 2
 left:
   bus: 1f00110000.csi
-  channel: 0
-right:
-  bus: 1f00110000.csi
   channel: 2
+right:
+  bus: 1f00128000.csi
+  channel: 0

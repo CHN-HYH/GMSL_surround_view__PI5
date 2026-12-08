@@ -2,7 +2,7 @@ rig:
   width_mm: null
   length_mm: null
 birdview:
-  mm_per_pixel: 1.0
+  mm_per_pixel: 1.5625
   margin_mm:
     front: null
     back: null
@@ -16,18 +16,18 @@ board:
   near_edge_mm: 90
 cameras:
   front:
-    x_mm: -33.0
-    y_mm: 60.0
+    x_mm: -35.1875
+    y_mm: 69.9375
     heading_deg: 90.0
   back:
-    x_mm: -18.0
-    y_mm: -105.0
+    x_mm: -31.5
+    y_mm: -163.3125
     heading_deg: -90.0
   left:
-    x_mm: -99.0
-    y_mm: -22.5
+    x_mm: -121.25
+    y_mm: -49.3125
     heading_deg: 180.0
   right:
-    x_mm: 30.0
-    y_mm: -27.5
+    x_mm: 76.0
+    y_mm: -38.5
     heading_deg: 0.0
